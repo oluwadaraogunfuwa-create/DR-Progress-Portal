@@ -1,0 +1,23 @@
+{
+  "name": "dr-progress-portal",
+  "version": "1.0.0",
+  "description": "Interactive portfolio showcasing education and projects with real-time progress tracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "dashboard",
+    "education",
+    "projects",
+    "progress-tracking"
+  ],
+  "author": "DR Portfolio",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oluwadaraogunfuwa-create/DR-Progress-Portal.git"
+  }
+}

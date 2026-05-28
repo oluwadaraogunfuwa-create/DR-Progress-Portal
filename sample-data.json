@@ -1,0 +1,316 @@
+{
+  "education": [
+    {
+      "id": 1717956000000,
+      "name": "Full Stack Web Development Bootcamp",
+      "institution": "Dev Academy",
+      "startDate": "2024-01-15",
+      "endDate": "2024-06-15",
+      "status": "completed",
+      "progress": 100,
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Git"
+      ],
+      "description": "Comprehensive bootcamp covering modern web development practices, MERN stack development, and best practices for production-ready applications."
+    },
+    {
+      "id": 1717956000001,
+      "name": "Advanced JavaScript and ES6+",
+      "institution": "Pluralsight",
+      "startDate": "2024-07-01",
+      "endDate": "",
+      "status": "in-progress",
+      "progress": 65,
+      "skills": [
+        "ES6+",
+        "Async/Await",
+        "Design Patterns",
+        "Testing",
+        "Performance Optimization"
+      ],
+      "description": "Deep dive into advanced JavaScript concepts including closures, prototypes, async programming, and modern design patterns."
+    },
+    {
+      "id": 1717956000002,
+      "name": "React Advanced Patterns",
+      "institution": "Frontend Masters",
+      "startDate": "2024-08-01",
+      "endDate": "",
+      "status": "in-progress",
+      "progress": 45,
+      "skills": [
+        "React Hooks",
+        "Context API",
+        "State Management",
+        "Performance Tuning",
+        "Component Architecture"
+      ],
+      "description": "Master advanced React patterns including custom hooks, context optimization, and building scalable component architectures."
+    },
+    {
+      "id": 1717956000003,
+      "name": "Data Structures and Algorithms",
+      "institution": "LeetCode",
+      "startDate": "2024-06-01",
+      "endDate": "",
+      "status": "in-progress",
+      "progress": 55,
+      "skills": [
+        "Arrays",
+        "Linked Lists",
+        "Trees",
+        "Graphs",
+        "Dynamic Programming",
+        "Sorting"
+      ],
+      "description": "Comprehensive study of data structures and algorithms essential for technical interviews and real-world problem solving."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1717956100000,
+      "name": "E-Commerce Platform",
+      "description": "Full-stack e-commerce solution with product catalog, shopping cart, payment integration using Stripe, and admin dashboard for managing inventory.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Stripe API",
+        "JWT"
+      ],
+      "startDate": "2024-03-01",
+      "endDate": "2024-05-30",
+      "status": "completed",
+      "progress": 100,
+      "repository": "https://github.com/username/ecommerce-platform",
+      "demo": "https://ecommerce-demo.vercel.app"
+    },
+    {
+      "id": 1717956100001,
+      "name": "Task Management Application",
+      "description": "Collaborative task management app with real-time updates, team collaboration features, and task prioritization built with Vue.js and Firebase.",
+      "technologies": [
+        "Vue.js",
+        "Firebase",
+        "Tailwind CSS",
+        "Vite",
+        "WebSocket"
+      ],
+      "startDate": "2024-06-01",
+      "endDate": "",
+      "status": "in-progress",
+      "progress": 75,
+      "repository": "https://github.com/username/task-manager",
+      "demo": "https://task-manager-demo.netlify.app"
+    },
+    {
+      "id": 1717956100002,
+      "name": "Social Media Dashboard",
+      "description": "Analytics dashboard for social media metrics aggregation from multiple platforms with beautiful visualizations and real-time data updates.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Chart.js",
+        "Material-UI",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "startDate": "2024-05-15",
+      "endDate": "2024-07-20",
+      "status": "completed",
+      "progress": 100,
+      "repository": "https://github.com/username/social-dashboard",
+      "demo": "https://social-dashboard-demo.vercel.app"
+    },
+    {
+      "id": 1717956100003,
+      "name": "AI Chat Application",
+      "description": "Real-time chat application with AI integration for intelligent responses, user authentication, message history, and typing indicators.",
+      "technologies": [
+        "Next.js",
+        "OpenAI API",
+        "Prisma",
+        "PostgreSQL",
+        "Socket.io",
+        "Tailwind CSS"
+      ],
+      "startDate": "2024-08-01",
+      "endDate": "",
+      "status": "in-progress",
+      "progress": 60,
+      "repository": "https://github.com/username/ai-chat-app",
+      "demo": ""
+    },
+    {
+      "id": 1717956100004,
+      "name": "Weather App",
+      "description": "Beautiful weather application with current conditions, 7-day forecast, and location-based weather updates using real-time weather API.",
+      "technologies": [
+        "React",
+        "OpenWeather API",
+        "Mapbox",
+        "Tailwind CSS",
+        "Axios"
+      ],
+      "startDate": "2024-02-01",
+      "endDate": "2024-02-28",
+      "status": "completed",
+      "progress": 100,
+      "repository": "https://github.com/username/weather-app",
+      "demo": "https://weather-app-demo.vercel.app"
+    },
+    {
+      "id": 1717956100005,
+      "name": "Blog Platform",
+      "description": "Modern blogging platform with markdown support, tagging system, search functionality, and user authentication for content creators.",
+      "technologies": [
+        "Next.js",
+        "Markdown",
+        "MongoDB",
+        "NextAuth",
+        "Tailwind CSS"
+      ],
+      "startDate": "2024-07-01",
+      "endDate": "",
+      "status": "planned",
+      "progress": 10,
+      "repository": "",
+      "demo": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": 1717956200000,
+      "name": "React",
+      "category": "frontend",
+      "proficiency": 85,
+      "years": 1.5
+    },
+    {
+      "id": 1717956200001,
+      "name": "JavaScript",
+      "category": "frontend",
+      "proficiency": 90,
+      "years": 2
+    },
+    {
+      "id": 1717956200002,
+      "name": "TypeScript",
+      "category": "frontend",
+      "proficiency": 75,
+      "years": 1
+    },
+    {
+      "id": 1717956200003,
+      "name": "Vue.js",
+      "category": "frontend",
+      "proficiency": 70,
+      "years": 0.8
+    },
+    {
+      "id": 1717956200004,
+      "name": "CSS/Tailwind",
+      "category": "frontend",
+      "proficiency": 80,
+      "years": 1.5
+    },
+    {
+      "id": 1717956200005,
+      "name": "Node.js",
+      "category": "backend",
+      "proficiency": 80,
+      "years": 1.5
+    },
+    {
+      "id": 1717956200006,
+      "name": "Express.js",
+      "category": "backend",
+      "proficiency": 78,
+      "years": 1.3
+    },
+    {
+      "id": 1717956200007,
+      "name": "Python",
+      "category": "backend",
+      "proficiency": 65,
+      "years": 1
+    },
+    {
+      "id": 1717956200008,
+      "name": "REST APIs",
+      "category": "backend",
+      "proficiency": 82,
+      "years": 1.5
+    },
+    {
+      "id": 1717956200009,
+      "name": "MongoDB",
+      "category": "database",
+      "proficiency": 75,
+      "years": 1
+    },
+    {
+      "id": 1717956200010,
+      "name": "PostgreSQL",
+      "category": "database",
+      "proficiency": 70,
+      "years": 0.8
+    },
+    {
+      "id": 1717956200011,
+      "name": "Firebase",
+      "category": "database",
+      "proficiency": 72,
+      "years": 0.9
+    },
+    {
+      "id": 1717956200012,
+      "name": "Docker",
+      "category": "devops",
+      "proficiency": 60,
+      "years": 0.5
+    },
+    {
+      "id": 1717956200013,
+      "name": "GitHub/Git",
+      "category": "tools",
+      "proficiency": 85,
+      "years": 2
+    },
+    {
+      "id": 1717956200014,
+      "name": "Webpack",
+      "category": "tools",
+      "proficiency": 65,
+      "years": 0.8
+    },
+    {
+      "id": 1717956200015,
+      "name": "Jest Testing",
+      "category": "tools",
+      "proficiency": 70,
+      "years": 0.9
+    },
+    {
+      "id": 1717956200016,
+      "name": "Next.js",
+      "category": "frontend",
+      "proficiency": 75,
+      "years": 1
+    },
+    {
+      "id": 1717956200017,
+      "name": "AWS",
+      "category": "devops",
+      "proficiency": 55,
+      "years": 0.5
+    }
+  ]
+}

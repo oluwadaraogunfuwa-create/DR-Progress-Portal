@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR Progress Portal - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">DR Progress Portal</h1>
+                <nav class="nav">
+                    <a href="#overview" class="nav-link active" data-section="overview">Overview</a>
+                    <a href="#education" class="nav-link" data-section="education">Education</a>
+                    <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                    <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Overview Section -->
+            <section id="overview" class="section active">
+                <div class="section-header">
+                    <h2>Overview & Progress</h2>
+                    <p>Track development progress across education and projects</p>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <!-- Main Stats -->
+                    <div class="stat-card">
+                        <div class="stat-icon education">📚</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="total-education">0</div>
+                            <div class="stat-label">Courses Completed</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon projects">🚀</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="total-projects">0</div>
+                            <div class="stat-label">Projects Built</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon skills">⚙️</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="total-skills">0</div>
+                            <div class="stat-label">Skills Mastered</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon hours">⏱️</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="total-hours">0</div>
+                            <div class="stat-label">Hours Invested</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Progress Overview Charts -->
+                <div class="charts-section">
+                    <div class="chart-container">
+                        <h3>Overall Progress</h3>
+                        <div class="progress-bar-large">
+                            <div class="progress-fill" id="overall-progress" style="width: 0%"></div>
+                        </div>
+                        <p class="progress-text"><span id="progress-percentage">0</span>% Complete</p>
+                    </div>
+
+                    <div class="chart-container">
+                        <h3>Development Timeline</h3>
+                        <canvas id="timelineChart" width="400" height="200"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education" class="section">
+                <div class="section-header">
+                    <h2>Education & Learning</h2>
+                    <p>Continuous learning journey and certifications</p>
+                </div>
+
+                <!-- Add Education Form -->
+                <div class="add-form-container">
+                    <button class="btn-toggle-form" id="toggle-edu-form">+ Add Education</button>
+                    <form id="education-form" class="add-form hidden">
+                        <input type="text" placeholder="Course/Program Name" id="edu-name" required>
+                        <input type="text" placeholder="Institution" id="edu-institution" required>
+                        <input type="date" id="edu-start-date" required>
+                        <input type="date" id="edu-end-date">
+                        <select id="edu-status">
+                            <option value="in-progress">In Progress</option>
+                            <option value="completed">Completed</option>
+                            <option value="planned">Planned</option>
+                        </select>
+                        <input type="number" placeholder="Progress %" id="edu-progress" min="0" max="100" value="0">
+                        <input type="text" placeholder="Skills (comma-separated)" id="edu-skills">
+                        <textarea placeholder="Description" id="edu-description"></textarea>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Add</button>
+                            <button type="button" class="btn-secondary" id="cancel-edu-form">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Education Timeline -->
+                <div class="timeline">
+                    <div id="education-list" class="education-list"></div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="section">
+                <div class="section-header">
+                    <h2>Projects & Portfolio</h2>
+                    <p>Showcasing completed and ongoing projects</p>
+                </div>
+
+                <!-- Add Project Form -->
+                <div class="add-form-container">
+                    <button class="btn-toggle-form" id="toggle-proj-form">+ Add Project</button>
+                    <form id="project-form" class="add-form hidden">
+                        <input type="text" placeholder="Project Name" id="proj-name" required>
+                        <textarea placeholder="Description" id="proj-description" required></textarea>
+                        <input type="text" placeholder="Technologies (comma-separated)" id="proj-technologies" required>
+                        <input type="date" id="proj-start-date" required>
+                        <input type="date" id="proj-end-date">
+                        <select id="proj-status">
+                            <option value="in-progress">In Progress</option>
+                            <option value="completed">Completed</option>
+                            <option value="planned">Planned</option>
+                        </select>
+                        <input type="number" placeholder="Progress %" id="proj-progress" min="0" max="100" value="0">
+                        <input type="url" placeholder="Repository URL" id="proj-repo">
+                        <input type="url" placeholder="Live Demo URL" id="proj-demo">
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Add</button>
+                            <button type="button" class="btn-secondary" id="cancel-proj-form">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-list"></div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section">
+                <div class="section-header">
+                    <h2>Skills & Expertise</h2>
+                    <p>Technical skills and proficiencies</p>
+                </div>
+
+                <!-- Add Skill Form -->
+                <div class="add-form-container">
+                    <button class="btn-toggle-form" id="toggle-skill-form">+ Add Skill</button>
+                    <form id="skill-form" class="add-form hidden">
+                        <input type="text" placeholder="Skill Name" id="skill-name" required>
+                        <select id="skill-category">
+                            <option value="frontend">Frontend</option>
+                            <option value="backend">Backend</option>
+                            <option value="database">Database</option>
+                            <option value="devops">DevOps</option>
+                            <option value="tools">Tools & Frameworks</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <input type="number" placeholder="Proficiency %" id="skill-proficiency" min="0" max="100" value="50">
+                        <input type="number" placeholder="Years of Experience" id="skill-years" step="0.1" min="0" value="0">
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Add</button>
+                            <button type="button" class="btn-secondary" id="cancel-skill-form">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Skills Grid -->
+                <div class="skills-container" id="skills-list"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 DR Progress Portal. Showcasing development journey and growth.</p>
+            <button id="export-btn" class="btn-export">Export Portfolio</button>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
